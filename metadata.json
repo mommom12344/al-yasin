@@ -1,0 +1,6 @@
+{
+  "name": "آل ياسين",
+  "description": "تطبيق رحلة إسلامية معرفية وروحية حول النبي ﷺ وأهل البيت عليهم السلام، القرآن الكريم، الأذكار، مواقيت الصلاة، المسبحة، التحديات ولوحة تحكم شاملة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
